@@ -21,11 +21,11 @@
 
 #import <Foundation/Foundation.h>
 
-#import "AFURLResponseSerialization.h"
-#import "AFURLRequestSerialization.h"
-#import "AFSecurityPolicy.h"
+#import <FlixelKit/AFURLResponseSerialization.h>
+#import <FlixelKit/AFURLRequestSerialization.h>
+#import <FlixelKit/AFSecurityPolicy.h>
 #if !TARGET_OS_WATCH
-#import "AFNetworkReachabilityManager.h"
+#import <FlixelKit/AFNetworkReachabilityManager.h>
 #endif
 
 #ifndef NS_DESIGNATED_INITIALIZER

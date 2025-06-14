@@ -29,11 +29,11 @@
 #import <CoreServices/CoreServices.h>
 #endif
 
-#import "AFHTTPRequestOperation.h"
-#import "AFURLResponseSerialization.h"
-#import "AFURLRequestSerialization.h"
-#import "AFSecurityPolicy.h"
-#import "AFNetworkReachabilityManager.h"
+#import <FlixelKit/AFHTTPRequestOperation.h>
+#import <FlixelKit/AFURLResponseSerialization.h>
+#import <FlixelKit/AFURLRequestSerialization.h>
+#import <FlixelKit/AFSecurityPolicy.h>
+#import <FlixelKit/AFNetworkReachabilityManager.h>
 
 #ifndef NS_DESIGNATED_INITIALIZER
 #if __has_attribute(objc_designated_initializer)
